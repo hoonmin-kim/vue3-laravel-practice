@@ -1,0 +1,13 @@
+node_modules
+dist
+build
+public/build
+*.lock
+.env
+.local
+coverage
+coverage/**
+/*.log
+.turbo
+.vite
+/.cache
